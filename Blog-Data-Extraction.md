@@ -1,3 +1,3 @@
-Medium
-Blogger
-Personal Blogger ??
+* Medium
+* Blogger
+* Personal Blog ??
